@@ -1,0 +1,3 @@
+The MacOS application has a self-updating function, which when run (from the Help menu by the user) will check for an updated version at GitHub. If one is available, it prompts the user asking whether they want to download the updated version. Choosing yes will result in the program downloading the .zip file from GitHub, unzipping it, and deleting the .zip file. The extracted application bundle will be in your Downloads folder.
+
+This feature is not yet available in Windows or Linux versions, so upgrading to a more recent version is a more manual task that involves updating one's local copy of the phamnexus repository.
