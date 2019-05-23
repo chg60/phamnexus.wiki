@@ -12,5 +12,5 @@ This wiki provides documentation for the installation and use of phamnexus. It a
 
 # Development
 * How to make recommendations or report bugs
-* Active features
+* [Active features](https://github.com/chg60/phamnexus/wiki/Active-Features)
 * Release Notes
