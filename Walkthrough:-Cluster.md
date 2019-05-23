@@ -4,7 +4,7 @@ First, launch PhameratorNexusBuilder.
 
 In the first Frame, you'll be asked to choose a run mode. Select the second run mode ("Retrieve phams from selected Clusters"). If you want to exclude draft genomes from this analysis, click the checkbox. Click "Next".
 
-In the second Frame, you'll be asked to choose a database. In this case, since we want Microbacterium phages from Actino_Draft, we'll choose Actino_Draft. Click "Next". _Note that if you don't have any databases in MySQL the application may not load the second frame._
+In the second Frame, you'll be asked to choose a database. In this case, since we want phages from Actino_Draft, we'll choose Actino_Draft. Click "Next". _Note that if you don't have any databases in MySQL the application may not load the second frame._
 
 Upon hitting "Next", you'll be prompted for whether you'd like to check the Hatfull server for updates. Since Actino_Draft is hosted on the Hatfull server (and updated 1+ times weekly), there's a good chance you would want to check for updates before proceeding. If updates are available, you'll have the option to download them immediately, or skip the download for now. If updates are downloaded, they'll be applied in place before the next Frame of the application loads. _Note that because the database is now >300MB it could take up to a couple of minutes to complete downloading and applying database updates before the third Frame loads..._
 
