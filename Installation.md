@@ -20,8 +20,19 @@ No standalone application is available yet, so the application must be run from 
 The program is written in Python3, available from [python.org](https://www.python.org/downloads/) or by running _sudo apt-get install python3_ in the Gnome Terminal. The dependencies aren't always installed on all distributions, so you may need to execute the following commands in the Gnome Terminal in order to run the program (substitute apt-get with your distribution's package manager):
 1.  sudo apt-get install python3-pip
 2.  sudo apt-get install python3-tk
-3.  sudo apt-get install pymysql
-4.  sudo apt-get install requests
+3.  sudo pip3 install pymysql
+4.  sudo pip3 install requests
+
+# SEA-PHAGES faculty (using 2017 SEA-VM)
+No standalone application is available yet, so the application must be run from source. However, a .desktop file is available that should allow you to double-click to execute the application. The following commands, when executed from the Terminal, should set you up such that you can run the application without any further steps.
+1.  sudo apt-get install python3
+2.  sudo apt-get install python3-pip
+3.  sudo apt-get install python3-tk
+4.  sudo pip3 install pymysql
+5.  sudo pip3 install requests
+6.  git clone https://www.github.com/chg60/phamnexus.git
+
+Run the application either by opening your file browser, navigating to phamnexus, and double-clicking the file with an icon, or by typing _python3 phamnexus/\_\_main\_\_.py_ in your Terminal
 
 # Run from source
 On all systems, assuming the dependencies are all met, the application can be launched from source code from your favorite command prompt by running _python3 \_\_main\_\_.py_.
