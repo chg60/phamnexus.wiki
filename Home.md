@@ -1,0 +1,15 @@
+This wiki provides documentation for the installation and use of phamnexus. It also includes version-specific release notes and documents features being worked on for the next release.
+
+# Getting Started
+* Description
+* Installation
+  * MacOS
+  * Ubuntu Linux
+  * Windows
+* Upgrade
+* FAQ
+
+# Development
+* How to make recommendations or report bugs
+* Active features
+* Release Notes
