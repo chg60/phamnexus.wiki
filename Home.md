@@ -6,6 +6,7 @@ This wiki provides documentation for the installation and use of phamnexus. It a
   * MacOS
   * Ubuntu Linux
   * Windows
+  * SEA-PHAGES faculty
 * Upgrade
 * FAQ
 
