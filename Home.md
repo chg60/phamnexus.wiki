@@ -7,7 +7,7 @@ This wiki provides documentation for the installation and use of phamnexus. It a
   * Ubuntu Linux
   * Windows
   * SEA-PHAGES faculty
-* Upgrade
+* [Upgrade](https://github.com/chg60/phamnexus/wiki/Upgrade)
 * FAQ
 
 # Development
