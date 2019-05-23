@@ -1,1 +1,13 @@
-fast
+Let's say you're interested in comparing all the Microbacterium phages from Actino_Draft.
+
+First, launch PhameratorNexusBuilder. 
+
+In the first Frame, you'll be asked to choose a run mode. Select the first run mode ("Retrieve phams from selected Hosts"). If you want to exclude draft genomes from this analysis, click the checkbox. Click "Next".
+
+In the second Frame, you'll be asked to choose a database. In this case, since we want Microbacterium phages from Actino_Draft, we'll choose Actino_Draft. Click "Next". _Note that if you don't have any databases in MySQL the application may not load the second frame._
+
+Upon hitting "Next", you'll be prompted for whether you'd like to check the Hatfull server for updates. Since Actino_Draft is hosted on the Hatfull server (and updated 1+ times weekly), there's a good chance you would want to check for updates before proceeding. If updates are available, you'll have the option to download them immediately, or skip the download for now. If updates are downloaded, they'll be applied in place before the next Frame of the application loads. _Note that because the database is now >300MB it could take up to a couple of minutes to complete downloading and applying database updates before the third Frame loads..._
+
+In the third frame, the main portion of the window has two boxes and two buttons. In the left box is the list of all available hosts in the selected database (Actino_Draft). In the right box is the list of all the hosts you've selected (empty, by default). By clicking the desired host name(s) in the left box and then the button "Add to Selection >>", your selected host(s) will be added to the selection box. If you realize you made a mistake you can click the host(s) in the selection box and then the button "<< Remove from Selection". Multiple selections can be made by clicking multiple names before clicking the "Add to Selection >>" button. Likewise multiple selections can be made by clicking multiple names before clicking the "<< Remove from Selection" button. Clicking a name twice is the same as not having clicked it at all. Once the host(s) in the selection box meet your needs, click "Make Nexus File".
+
+You'll be prompted for a save location and filename - enter a name and location that will be meaningful to you. Once you click "Save", the computer will query the database for PhageIDs and phams matching your selection, line them up, and write out the Nexus file to your chosen location/filename. You'll be prompted when the program is done writing your Nexus file. Depending on how many phages are in your selection, this could take a few minutes.
