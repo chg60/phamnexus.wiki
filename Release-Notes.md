@@ -1,5 +1,17 @@
-Current Version (0.1.8)
+Current Version (1.0.1)
 -----------------------
+* Improved sorting/selection possibilities for final phage selection before building the Nexus file
+
+Version 0.1.10
+--------------
+* Parallel processing on the biggest bottleneck of the workflow (building each phage's nexus string of 0s and 1s for each pham present in any of the phages being compared)
+
+Version 0.1.9
+-------------
+* seafaculty.desktop file added to allow SEA-PHAGES faculty to double-click to run the application
+
+Version 0.1.8
+-------------
 * MacOS and Linux versions can synchronize their local databases with Hatfull server databases (e.g. if using local database Actino_Draft, the user will be prompted whether they'd like to check for updates at the Hatfull server; if the version is 1+ versions behind Actino_Draft hosted on the Hatfull server, user will be asked if they want to download and apply updates before choosing phages/hosts/clusters to compare)
  
 Version 0.1.7
