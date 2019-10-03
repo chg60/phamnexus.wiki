@@ -1,5 +1,10 @@
-Current Version (1.0.1)
+Current Version (1.2.0)
 -----------------------
+* Fixed bug with sorting
+* Switched to use of Numpy arrays to store phage metadata rather than dictionaries of lists.
+
+Version 1.0.1
+-------------
 * Improved sorting/selection possibilities for final phage selection before building the Nexus file
 
 Version 0.1.10
