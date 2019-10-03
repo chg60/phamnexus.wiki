@@ -11,11 +11,7 @@ This wiki provides documentation for the installation and use of phamnexus. It a
 * [FAQ](https://github.com/chg60/phamnexus/wiki/FAQ)
 
 # Walkthroughs
-* [Get Nexus file for all Microbacterium phages]()
-* [Get Nexus file for all Cluster F phages]()
 * [Get Nexus file for selected phages]()
-* [Get Nexus file for all phages]()
-* [Get Nexus file for random phages]()
 
 # Development
 * [How to make recommendations or report bugs](https://github.com/chg60/phamnexus/wiki/Recommendations-and-Bug-Reports)
