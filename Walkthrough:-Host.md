@@ -1,6 +1,6 @@
 Let's say you're interested in comparing all the Microbacterium phages from Actino_Draft.
 
-First, launch PhameratorNexusBuilder. 
+First, launch PhamNexus. 
 
 In the first Frame, you'll be asked to choose a run mode. Select the first run mode ("Retrieve phams from selected Hosts"). If you want to exclude draft genomes from this analysis, click the checkbox. Click "Next".
 
