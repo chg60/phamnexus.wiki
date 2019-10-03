@@ -2,4 +2,4 @@ Phamerator databases ([Cresawn et al., 2011](https://doi.org/10.1186/1471-2105-1
 
 The purpose of this program is to bridge the current gap between Phamerator databases and Splitstree diagrams, by providing a simple interface for users to select which genomes they want to compare, and automating construction of a Nexus (alignment) file from that selection. The resulting Nexus file can then be used as an input to Splitstree4, to generate a dendrogram/phylogram depicting genetic distance as a function of shared (or not shared) gene content.
 
-The current version builds on a command line-only tool I wrote some time ago by wrapping it in a relatively lightweight, minimalistic GUI. This and other improvements make this program faster and easier to use.
+The current version builds on a command line-only tool we developed some time ago by wrapping it in a relatively lightweight, minimalistic GUI. This and other improvements make this program faster and easier to use.
