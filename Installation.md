@@ -1,11 +1,13 @@
-PhamNexus is written in the Python3 programming language. It interacts with local instances of MySQL databases with the assumption that they are compliant with the current [schema used with Phamerator](https://github.com/SEA-PHAGES/pdm_utils/tree/master/misc/schema).
+PhamNexus is a Python 3 program that interacts with local instances of [Phamerator schema-compliant](https://github.com/SEA-PHAGES/pdm_utils/tree/master/misc/schema) MySQL databases to generate Nexus files for use with Splitstree4.
 
 # Dependencies
 In order to run the program, the following must exist on your machine:
 * MySQL (version 5.7 recommended)
-* Python3
-* Python3 modules _pymysql_, _tk_, _numpy_, and _requests_
+* Python 3.5 or higher
+* Python 3 modules _pymysql_, _tk_, _numpy_, and _requests_
 * Git
+
+We recommend the use of the [Anaconda package manager for Python 3](https://www.anaconda.com/distribution/) to facilitate installation of compatible versions of both Python 3 and the required Python modules.
 
 # Run from source
 On all systems, assuming the dependencies are all met, the application can be launched from source code from your favorite command prompt by running the following commands:
@@ -14,8 +16,7 @@ On all systems, assuming the dependencies are all met, the application can be la
 
 # Linux (tested Ubuntu 14.04+)
 
-NOTE: This is the easiest in terms of obtaining the dependencies, but will require some additional setup if you don't have a computer that runs Linux (either natively or through a virtual machine).
-* MySQL
+* Install MySQL
   * Open a terminal
   * Substitute your Linux distribution's default package manager in the following command:
     * _sudo apt install mysql-server_
@@ -31,13 +32,13 @@ NOTE: This is the easiest in terms of obtaining the dependencies, but will requi
     * _sudo pip3 install requests_
     * _sudo pip3 install numpy_
 
-* Git
+* Install Git
   * Open a terminal
   * Substitute your Linux distribution's default package manager in the following command:
     * _sudo apt install git_
   * Now you can retrieve a copy of PhamNexus by running: _git clone https://www.github.com/chg60/phamnexus_
 
-# MacOS (10.12+)
+# MacOS (10.12-10.14)
 
 NOTE: This is not for the faint of heart.
 * MySQL 5.7 
