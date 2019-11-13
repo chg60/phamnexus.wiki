@@ -5,7 +5,7 @@ This wiki provides documentation for the installation and use of phamnexus. It a
 * [Installation](https://github.com/chg60/phamnexus/wiki/Installation)
   * Linux (Ubuntu 14.04 tested)
   * SEA-PHAGES faculty
-* [Upgrade](https://github.com/chg60/phamnexus/wiki/Update)
+* [Update](https://github.com/chg60/phamnexus/wiki/Update)
 * [FAQ](https://github.com/chg60/phamnexus/wiki/FAQ)
 
 # Walkthroughs
