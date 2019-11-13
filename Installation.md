@@ -27,3 +27,6 @@ On all systems, assuming the dependencies are all met, the application can be la
 # SEA-PHAGES Faculty
 A copy of the 2017 SEA_VM containing the latest version of PhamNexus is available at [dropbox](https://www.dropbox.com/s/kpb4c941nkssxyx/SEAVM_2017.zip?dl=0).
 
+# MacOS
+You're on your own in terms of obtaining the appropriate dependencies, but it does run natively on MacOS. (I develop it on MacOS Mojave 10.14.6 using Python 3.8.0).
+
